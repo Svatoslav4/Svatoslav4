@@ -1,8 +1,8 @@
-<div align="center">
+ <div align="center">
 
 # Hi there! 👋 I'm Svyatoslav
 
-### Backend Developer | Node.js | NestJS | AI Enthusiast
+### Backend Developer | Node.js | NestJS | TypeScript | AI Enthusiast
 
 <i>Building scalable applications and exploring modern technologies.</i>
 
@@ -27,7 +27,7 @@
 
 Hi! I'm Svyatoslav, a Backend Developer passionate about building scalable and reliable applications.
 
-My main focus is Node.js and NestJS.
+My main focus is Node.js, TypeScript and NestJS.
 
 I enjoy designing REST APIs, working with databases, implementing authentication systems, and exploring modern backend architectures.
 
@@ -72,7 +72,11 @@ I constantly learn new technologies and improve my programming skills.
 
 **AI & Integrations**
 
-<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
 
 ---
 
@@ -86,11 +90,10 @@ I constantly learn new technologies and improve my programming skills.
 ### 🤝 Let's Connect
 
 <a href="https://github.com/Svatoslav4">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <br/><br/>
