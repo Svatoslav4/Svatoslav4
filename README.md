@@ -2,7 +2,7 @@
 
 # Hi there! 👋 I'm Svyatoslav
 
-### Backend Developer | Node.js | NestJS | TypeScript | AI Enthusiast
+### Backend Developer | Node.js | NestJS | TypeScript | AI Integration
 
 <i>Building scalable applications and exploring modern technologies.</i>
 
